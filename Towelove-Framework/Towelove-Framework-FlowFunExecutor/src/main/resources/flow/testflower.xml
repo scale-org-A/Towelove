@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns="http://www.springframework.org/schema/beans"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-4.3.xsd">
+
+    <!--顺风车司机查找附近乘客聚合信息-->
+    <bean id="towelove_test_flow_executor:towelove.test.flow.template"
+          class="blossom.project.towelove.framework.flower.executor.FlowTemplate">
+        <property name="beforeExecutor">
+            <list>
+                <value>toweloveComponent</value>
+            </list>
+        </property>
+        <property name="executor">
+            <list>
+            </list>
+        </property>
+        <property name="afterExecutor">
+            <list>
+            </list>
+        </property>
+        <property name="executorEnable" value="false"/>
+    </bean>
+              
+
+</beans>

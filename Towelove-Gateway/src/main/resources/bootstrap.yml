@@ -1,0 +1,30 @@
+spring:
+  application:
+    # application name
+    name: towelove-gateway
+  profiles:
+    # environment active
+    active: @activeProperties@
+  cloud:
+    nacos:
+      discovery:
+        server-addr: @nacosAddress@
+        namespace: @nacosNamespace@
+        username: nacos
+        password: Venus20230829
+      config:
+        file-extension: yaml
+        # shared configs
+        shared-configs[0]:
+          data-id: towelove-base-dev.yaml
+          refresh: true
+        shared-configs[1]:
+          data-id: towelove-redis-dev.yaml
+          refresh: true
+        shared-configs[2]:
+          data-id: towelove-gateway-dev.yaml
+          refresh: true
+        server-addr: @nacosAddress@
+        namespace: @nacosNamespace@
+        username: nacos
+        password: Venus20230829
